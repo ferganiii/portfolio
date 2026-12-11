@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ar="محمد فرجاني — مطوّر واجهات أمامية" data-en="Mohamed Fergani — Front-end developer">محمد فرجاني — مطوّر واجهات أمامية</title>
+<meta name="description" content="محمد فرجاني، مطوّر واجهات أمامية من دمنهور، البحيرة. واجهات عربية RTL وتطبيقات أندرويد.">
+<meta name="theme-color" content="#F4EFE6">
+<meta property="og:title" content="محمد فرجاني — مطوّر واجهات أمامية">
+<meta property="og:description" content="واجهات عربية RTL وتطبيقات أندرويد: كتالوج جملة، برنامج حسابات، وتطبيق إدارة أموال.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130F'/%3E%3Cpath d='M20 50V14h6l6 22 6-22h6v36h-6V28l-6 18-6-18v22z' fill='%23D2451E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --paper:#F4EFE6;
+    --paper-2:#EAE2D3;
+    --ink:#16130F;
+    --ink-2:#4C453D;
+    --ink-3:#857C70;
+    --accent:#D2451E;
+    --line:rgba(22,19,15,.16);
+    --line-2:rgba(22,19,15,.32);
+    --display:'Amiri',Georgia,serif;
+    --body:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --pad:clamp(20px,5vw,64px);
+    --max:1240px;
+  }
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);font-weight:400;font-size:17px;line-height:1.85;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.045;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;line-height:1.34}
+  p{margin:0}
+  ::selection{background:var(--accent);color:var(--paper)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+  .shell{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad);position:relative}
+  .mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;line-height:1.6}
+  .muted{color:var(--ink-3)}
+
+  /* ---------- top bar ---------- */
+  .top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:40}
+  .top__in{display:flex;align-items:center;gap:14px;min-height:56px}
+  .top__name{font-family:var(--display);font-weight:700;font-size:17px;white-space:nowrap}
+  .top__sep{width:26px;height:1px;background:var(--line-2);flex:0 0 auto}
+  .top__loc{color:var(--ink-3)}
+  .top__right{margin-inline-start:auto;display:flex;align-items:center;gap:18px}
+  .top__link{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent;padding-block-end:2px;white-space:nowrap}
+  .top__link:hover{color:var(--accent);border-color:var(--accent)}
+  @media(max-width:620px){
+    .top__loc,.top__sep{display:none}
+    .top__right{gap:14px}
+  }
+  @media(max-width:420px){
+    .top__link[href="#about"]{display:none}
+  }
+  .lang{
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+    background:none;border:1px solid var(--line-2);color:var(--ink);
+    padding:5px 10px;cursor:pointer;transition:background .15s,color .15s,border-color .15s;
+  }
+  .lang:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:clamp(28px,4vw,44px) clamp(40px,6vw,72px);overflow:hidden}
+  .hero__meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;color:var(--ink-2);margin-block-end:clamp(22px,3.4vw,38px)}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);padding:4px 9px;color:var(--ink)}
+  .tag i{width:6px;height:6px;background:var(--accent);display:inline-block}
+  .hero__grid{display:grid;gap:clamp(26px,3.5vw,44px)}
+  @media(min-width:900px){
+    .hero__grid{grid-template-columns:minmax(0,1fr) clamp(270px,29vw,400px);align-items:start}
+  }
+  .hero h1{
+    font-size:clamp(2.85rem,7.9vw,6.1rem);
+    line-height:1.2;
+    font-weight:700;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero h1 .line{display:block}
+  .hero__bio{margin-block-start:clamp(20px,2.6vw,30px);max-width:42ch;color:var(--ink-2);font-size:clamp(15px,1.5vw,16.5px);line-height:2}
+  .hero__stack{display:flex;flex-wrap:wrap;gap:6px 18px;margin-block-start:26px;color:var(--ink-3)}
+  @media(max-width:520px){.hero__stack{gap:4px 12px;font-size:10.5px}}
+  .hero__stack span{white-space:nowrap}
+
+  .portrait{position:relative;margin:0}
+  .portrait img{width:100%;height:auto;filter:saturate(.95) contrast(1.02)}
+  .portrait figcaption{margin-block-start:9px;display:flex;justify-content:space-between;gap:12px;color:var(--ink-3)}
+  @media(max-width:899px){.portrait{max-width:420px}}
+  @media(min-width:900px){
+    .portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
+  }
+
+  /* ---------- section scaffolding ---------- */
+  .sec{padding-block:clamp(52px,7vw,96px);border-top:1px solid var(--line)}
+  .sec--dark{background:var(--ink);color:var(--paper);border-top:0}
+  .sec--sand{background:var(--paper-2)}
+  .sec--tight{padding-block:clamp(44px,5.5vw,74px)}
+  .kicker{
+    display:flex;align-items:center;gap:14px;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+    color:#3B352D;padding-block-end:10px;border-bottom:1px solid var(--line);
+    margin-block-end:clamp(24px,3.4vw,40px);
+  }
+  .sec--dark .kicker{color:rgba(244,239,230,.6);border-color:rgba(244,239,230,.26)}
+  .kicker__num{color:var(--accent);font-weight:500}
+  .sec--dark .kicker__num{color:#E9714A}
+  .kicker__label{flex:1}
+  .kicker__meta{color:var(--ink-3)}
+  .sec--dark .kicker__meta{color:rgba(244,239,230,.42)}
+  @media(max-width:680px){.kicker__meta{display:none}}
+
+  h2.big{font-size:clamp(2.1rem,5.4vw,3.9rem);line-height:1.28}
+  h2.big em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink-2);font-size:clamp(15px,1.45vw,16.5px);line-height:2}
+  .sec--dark .lede{color:rgba(244,239,230,.8)}
+
+  /* ---------- 01 catalogue ---------- */
+  .plate{position:relative;margin:0}
+  .plate img{width:100%;height:auto;border:1px solid var(--line)}
+  .plate figcaption{display:flex;justify-content:space-between;gap:6px 14px;margin-block-start:9px;color:var(--ink-3);flex-wrap:wrap}
+  @media(max-width:700px){.plate figcaption{flex-direction:column;gap:2px}}
+  .p1__head{display:grid;gap:clamp(18px,3vw,44px);margin-block-start:clamp(26px,3.4vw,42px)}
+  @media(min-width:880px){
+    .p1__head{grid-template-columns:minmax(0,1fr) minmax(0,.92fr)}
+    .p1__text{padding-block-start:8px}
+  }
+  .p1__title .idx{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--accent);display:block;margin-block-end:8px}
+  .p1__title .lede{margin-block-start:6px}
+  .facts{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+  .facts li{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+  .facts b{font-family:var(--mono);font-weight:400;font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);min-width:74px;flex:0 0 auto;padding-block-start:4px}
+  .cta-line{display:inline-flex;align-items:center;gap:10px;margin-block-start:24px;text-decoration:none;color:var(--ink);font-family:var(--display);font-size:19px;font-weight:700;border-bottom:1px solid var(--accent);padding-block-end:2px}
+  .cta-line:hover{color:var(--accent)}
+  .cta-line svg{flex:0 0 auto}
+
+  /* ---------- 02 accounts ---------- */
+  .app2{display:grid;gap:clamp(26px,4vw,64px)}
+  @media(min-width:880px){.app2{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}}
+  .specs{list-style:none;margin:0;padding:0;border-top:1px solid rgba(244,239,230,.22)}
+  .specs li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(244,239,230,.13);font-size:14px;color:rgba(244,239,230,.88)}
+  .specs span{font-family:var(--mono);font-size:10.5px;color:rgba(244,239,230,.52);letter-spacing:.08em;text-align:end;padding-block-start:4px}
+  .note{margin-block-start:22px;color:var(--ink-3)}
+  .sec--dark .note{color:rgba(244,239,230,.42)}
+
+  /* ---------- 03 flousy ---------- */
+  .app3{display:grid;gap:clamp(26px,4vw,64px)}
+  @media(min-width:880px){.app3{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}}
+  .wallets{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  @media(min-width:560px){.wallets{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,44px)}}
+  .wallets li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .wallets .w{font-family:var(--display);font-size:20px;font-weight:700}
+  .wallets .n{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);letter-spacing:.08em}
+
+  /* ---------- 04 graduation ---------- */
+  .grad{display:grid;gap:clamp(18px,2.6vw,32px)}
+  @media(min-width:780px){
+    .grad{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:start}
+    .grad figure:nth-child(2){margin-block-start:clamp(30px,7vw,110px)}
+  }
+  .grad figure{margin:0}
+  .grad img{width:100%;height:auto;border:1px solid var(--line)}
+  .grad figcaption{margin-block-start:8px;color:var(--ink-3)}
+
+  /* ---------- 05 about ---------- */
+  .about{display:grid;gap:clamp(26px,4vw,64px)}
+  @media(min-width:880px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  .about p{color:var(--ink-2);font-size:clamp(15px,1.45vw,16.5px);line-height:2;margin-block-end:18px}
+  .skills{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .skills li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .skills .s{font-family:var(--display);font-size:19px;font-weight:700}
+  .skills .d{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);letter-spacing:.08em;text-align:end}
+
+  /* ---------- contact ---------- */
+  .contact{padding-block:clamp(60px,8vw,120px)}
+  .contact h2{font-size:clamp(2.4rem,6.6vw,4.6rem);line-height:1.24}
+  .contact h2 em{font-style:normal;color:#E9714A}
+  .contact__body{margin-block-start:clamp(22px,3vw,34px);max-width:44ch;color:rgba(244,239,230,.74);font-size:16px;line-height:1.95}
+  .contact__links{margin-block-start:clamp(30px,4.4vw,48px);border-top:1px solid rgba(244,239,230,.2)}
+  .clink{
+    display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+    padding:20px 0;border-bottom:1px solid rgba(244,239,230,.2);
+    text-decoration:none;color:var(--paper);
+    transition:color .16s ease,padding-inline-start .16s ease;
+  }
+  .clink:hover{color:#E9714A;padding-inline-start:10px}
+  .clink__k{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:700}
+  .clink__v{font-family:var(--mono);font-size:12px;letter-spacing:.07em;color:rgba(244,239,230,.66);text-align:end}
+  .clink:hover .clink__v{color:#E9714A}
+  .contact__note{margin-block-start:24px;color:rgba(244,239,230,.4)}
+
+  /* ---------- footer ---------- */
+  .foot{border-top:1px solid var(--line);padding-block:20px 32px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--ink-3)}
+
+  html.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    html.js .reveal{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="shell top__in">
+    <span class="top__name" data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span>
+    <span class="top__sep" aria-hidden="true"></span>
+    <span class="mono top__loc" data-ar="دمنهور · البحيرة" data-en="Damanhour · Beheira">دمنهور · البحيرة</span>
+    <div class="top__right">
+      <a class="mono top__link" href="#work" data-ar="المشاريع" data-en="Work">المشاريع</a>
+      <a class="mono top__link" href="#about" data-ar="عني" data-en="About">عني</a>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language / تغيير اللغة"><span id="langLabel">EN</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="shell">
+      <div class="hero__meta mono">
+        <span class="tag"><i aria-hidden="true"></i><span data-ar="متاح لمشاريع فريلانس" data-en="Open to freelance work">متاح لمشاريع فريلانس</span></span>
+        <span data-ar="واجهات أمامية · React" data-en="Front-end · React">واجهات أمامية · React</span>
+      </div>
+
+      <div class="hero__grid">
+        <div>
+          <h1>
+            <span class="line" data-ar="بابني واجهات" data-en="I build Arabic">بابني واجهات</span>
+            <span class="line" data-ar="عربية" data-en="interfaces">عربية</span>
+            <span class="line"><em data-ar="بتشتغل صح." data-en="that work.">بتشتغل صح.</em></span>
+          </h1>
+          <p class="hero__bio" data-ar="مطوّر واجهات أمامية من دمنهور، البحيرة. اتعلّمت React بنفسي من 2023، وبابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ." data-en="Front-end developer from Damanhour, Beheira. Self-taught in React since 2023, I build Arabic RTL interfaces and Android apps that are used in real work: a B2B wholesale catalogue for auto-parts traders, an accounting and inventory app, and a money-and-wallets manager.">مطوّر واجهات أمامية من دمنهور، البحيرة. اتعلّمت React بنفسي من 2023، وبابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ.</p>
+          <div class="hero__stack mono">
+            <span>React</span><span>JavaScript</span><span>Tailwind CSS</span><span>Capacitor</span><span>Git</span>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <img src="assets/portrait.jpg" width="800" height="1000" alt="محمد فرجاني">
+          <figcaption class="mono">
+            <span data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span>
+            <span data-ar="٢٠٢٦" data-en="2026">٢٠٢٦</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 CATALOGUE -->
+  <section class="sec" id="work">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">01</span>
+        <span class="kicker__label" data-ar="مشروع ويب — كتالوج جملة" data-en="Web project — B2B catalogue">مشروع ويب — كتالوج جملة</span>
+        <span class="kicker__meta" data-ar="عربي RTL" data-en="Arabic RTL">عربي RTL</span>
+      </div>
+
+      <figure class="plate reveal">
+        <picture>
+          
+          <img src="assets/almadina-products.jpg" width="1280" height="990" alt="صفحة المنتجات في كتالوج المدينة المنورة: كروت أصناف بأرقام وأسعار بالجنيه">
+        </picture>
+        <figcaption class="mono">
+          <span data-ar="صفحة المنتجات — من الكتالوج الحقيقي" data-en="Products page — from the real catalogue">صفحة المنتجات — من الكتالوج الحقيقي</span>
+          <span data-ar="نموذج تجريبي ببيانات وهمية" data-en="demo build, sample data">نموذج تجريبي ببيانات وهمية</span>
+        </figcaption>
+      </figure>
+
+      <div class="p1__head">
+        <div class="p1__title reveal">
+          <span class="idx">01 / 04</span>
+          <h2 class="big" data-ar="المدينة المنورة" data-en="Al Madina">المدينة المنورة</h2>
+          <p class="lede" data-ar="كتالوج قطع غيار سيارات للتجار بالجملة" data-en="Wholesale auto-parts catalogue for traders">كتالوج قطع غيار سيارات للتجار بالجملة</p>
+        </div>
+        <div class="p1__text reveal">
+          <p class="lede" data-ar="الكتالوج بيستبدل الكتالوج الورقي اللي كان بيتبعت للعملاء: أصناف مقسّمة على أقسام، بحث وفلترة، قائمة استفسار بتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار. الواجهة عربية من الأول ومتجاوبة، وبتفتح من الموبايل زي الديسكتوب." data-en="The catalogue replaces the printed one that used to go to customers: items split by category, search and filters, an inquiry list sent to the trader on WhatsApp, and an admin panel for items, prices and visitor accounts. Arabic-first and fully responsive, it works the same on a phone as on a desktop.">الكتالوج بيستبدل الكتالوج الورقي اللي كان بيتبعت للعملاء: أصناف مقسّمة على أقسام، بحث وفلترة، قائمة استفسار بتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار. الواجهة عربية من الأول ومتجاوبة، وبتفتح من الموبايل زي الديسكتوب.</p>
+          <ul class="facts">
+            <li><b data-ar="الواجهة" data-en="FRONT">الواجهة</b><span data-ar="عربي RTL · متجاوبة · بحث وفلترة" data-en="Arabic RTL · responsive · search and filters">عربي RTL · متجاوبة · بحث وفلترة</span></li>
+            <li><b data-ar="الإدارة" data-en="ADMIN">الإدارة</b><span data-ar="لوحة تحكم للأصناف والأسعار والزوار" data-en="panel for items, prices and visitors">لوحة تحكم للأصناف والأسعار والزوار</span></li>
+            <li><b data-ar="الطلب" data-en="ORDERS">الطلب</b><span data-ar="قائمة استفسار تُرسل على واتساب" data-en="inquiry list sent to WhatsApp">قائمة استفسار تُرسل على واتساب</span></li>
+          </ul>
+          <a class="cta-line" href="https://ferganiii.github.io/almadina-demo/" target="_blank" rel="noopener noreferrer">
+            <span data-ar="افتح النموذج التجريبي" data-en="Open the live demo">افتح النموذج التجريبي</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 ACCOUNTS APP -->
+  <section class="sec sec--dark">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">02</span>
+        <span class="kicker__label" data-ar="تطبيق أندرويد — محاسبة ومخزون" data-en="Android app — accounting and inventory">تطبيق أندرويد — محاسبة ومخزون</span>
+        <span class="kicker__meta">ANDROID</span>
+      </div>
+
+      <div class="app2">
+        <div class="reveal">
+          <h2 class="big" data-ar="حسابات" data-en="Hesabat">حسابات</h2>
+          <p class="lede" style="margin-block-start:14px;max-width:38ch" data-ar="برنامج محاسبة ومخزون لمحلات وتجار: فواتير، أرصدة، مخزون، وتقارير، كله على الموبايل ومن غير إنترنت." data-en="Accounting and inventory for shops and traders: invoices, balances, stock and reports, all on the phone and without internet.">برنامج محاسبة ومخزون لمحلات وتجار: فواتير، أرصدة، مخزون، وتقارير، كله على الموبايل ومن غير إنترنت.</p>
+          <p class="lede" style="margin-block-start:16px;max-width:42ch" data-ar="التطبيق مبني بـ React و Capacitor، وبياناته كلها على الجهاز في قاعدة بيانات محلية مشفّرة بـ SQLCipher، ومفتاحها محفوظ في Android Keystore، وبيطبع الإيصالات على طابعة بلوتوث حرارية." data-en="Built with React and Capacitor. All data stays on the device in a local database encrypted with SQLCipher, with the key held in Android Keystore. Receipts print on a Bluetooth thermal printer.">التطبيق مبني بـ React و Capacitor، وبياناته كلها على الجهاز في قاعدة بيانات محلية مشفّرة بـ SQLCipher، ومفتاحها محفوظ في Android Keystore، وبيطبع الإيصالات على طابعة بلوتوث حرارية.</p>
+          <p class="mono note" data-ar="شاشات التطبيق متاحة عند الطلب" data-en="App screens available on request">شاشات التطبيق متاحة عند الطلب</p>
+        </div>
+        <ul class="specs reveal">
+          <li><span data-ar="فواتير بيع وشراء وسداد" data-en="Sales, purchase and payment invoices">فواتير بيع وشراء وسداد</span><span>INVOICES</span></li>
+          <li><span data-ar="أرصدة العملاء والموردين" data-en="Customer and supplier balances">أرصدة العملاء والموردين</span><span>BALANCES</span></li>
+          <li><span data-ar="مخزون بتكلفة المتوسط المرجّح" data-en="Inventory at weighted-average cost">مخزون بتكلفة المتوسط المرجّح</span><span>STOCK</span></li>
+          <li><span data-ar="تقارير أرباح" data-en="Profit reports">تقارير أرباح</span><span>REPORTS</span></li>
+          <li><span data-ar="طباعة على طابعة حرارية" data-en="Thermal receipt printing">طباعة على طابعة حرارية</span><span>ESC/POS</span></li>
+          <li><span data-ar="قاعدة بيانات مشفّرة" data-en="Encrypted local database">قاعدة بيانات مشفّرة</span><span>SQLCIPHER</span></li>
+          <li><span data-ar="مفتاح التشفير في Keystore" data-en="Encryption key in Keystore">مفتاح التشفير في Keystore</span><span>KEYSTORE</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 FLOUSY -->
+  <section class="sec sec--tight">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">03</span>
+        <span class="kicker__label" data-ar="تطبيق أندرويد — إدارة أموال" data-en="Android app — money manager">تطبيق أندرويد — إدارة أموال</span>
+        <span class="kicker__meta">ANDROID</span>
+      </div>
+
+      <div class="app3">
+        <div class="reveal">
+          <h2 class="big" data-ar="فلوسي" data-en="Flousy">فلوسي</h2>
+          <p class="lede" style="margin-block-start:14px;max-width:40ch" data-ar="كل فلوسك في مكان واحد: رصيد كل محفظة، وكل حركة بتسجيلها — دخل، مصروف، تحويل، وتسوية رصيد." data-en="All your money in one place: each wallet's balance, and every movement logged — income, expense, transfer and balance reconciliation.">كل فلوسك في مكان واحد: رصيد كل محفظة، وكل حركة بتسجيلها — دخل، مصروف، تحويل، وتسوية رصيد.</p>
+          <p class="lede" style="margin-block-start:16px;max-width:40ch" data-ar="فيه تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة. مبني بـ React Native و Expo، وبيشتغل أوفلاين بالكامل." data-en="Reports and PDF/Excel export, plus a PIN or fingerprint lock. Built with React Native and Expo, and fully offline.">فيه تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة. مبني بـ React Native و Expo، وبيشتغل أوفلاين بالكامل.</p>
+          <p class="mono muted" style="margin-block-start:20px" data-ar="شاشات التطبيق متاحة عند الطلب" data-en="App screens available on request">شاشات التطبيق متاحة عند الطلب</p>
+        </div>
+        <ul class="wallets reveal">
+          <li><span class="w">WE Pay</span><span class="n">WALLET</span></li>
+          <li><span class="w" data-ar="فودافون كاش" data-en="Vodafone Cash">فودافون كاش</span><span class="n">WALLET</span></li>
+          <li><span class="w">InstaPay</span><span class="n">WALLET</span></li>
+          <li><span class="w">myFawry</span><span class="n">WALLET</span></li>
+          <li><span class="w" data-ar="كاش" data-en="Cash">كاش</span><span class="n">WALLET</span></li>
+          <li><span class="w" data-ar="حركات وتحويلات" data-en="Transactions and transfers">حركات وتحويلات</span><span class="n">LEDGER</span></li>
+          <li><span class="w" data-ar="تقارير وتصدير" data-en="Reports and export">تقارير وتصدير</span><span class="n">PDF · XLSX</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 GRADUATION -->
+  <section class="sec sec--sand">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">04</span>
+        <span class="kicker__label" data-ar="مشروع التخرج ٢٠٢٥" data-en="Graduation project, 2025">مشروع التخرج ٢٠٢٥</span>
+        <span class="kicker__meta">IRON GYM</span>
+      </div>
+      <div class="grad">
+        <figure class="reveal">
+          <img src="assets/grad-1.jpg" width="760" height="1013" alt="محمد ماسك كتيّب مشروع التخرج Iron Gym">
+          <figcaption class="mono" data-ar="كتيّب المشروع — يوم المناقشة" data-en="Project booklet — defence day">كتيّب المشروع — يوم المناقشة</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/grad-2.jpg" width="760" height="950" alt="صورة كاملة لمحمد مع كتيّب مشروع التخرج">
+          <figcaption class="mono" data-ar="Iron Gym" data-en="Iron Gym">Iron Gym</figcaption>
+        </figure>
+      </div>
+      <p class="lede reveal" style="margin-block-start:clamp(24px,3.4vw,38px);max-width:50ch" data-ar="مشروع تخرجي كان Iron Gym: ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها." data-en="My graduation project was Iron Gym, a web app for a gym, from the first screen to the last detail.">مشروع تخرجي كان Iron Gym: ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها.</p>
+    </div>
+  </section>
+
+  <!-- 05 ABOUT -->
+  <section class="sec" id="about">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">05</span>
+        <span class="kicker__label" data-ar="عني" data-en="About">عني</span>
+        <span class="kicker__meta" data-ar="دمنهور، البحيرة، مصر" data-en="Damanhour, Beheira, Egypt">دمنهور، البحيرة، مصر</span>
+      </div>
+      <div class="about">
+        <div class="reveal">
+          <p data-ar="بدأت React بنفسي في 2023، وباشتغل على الواجهة كاملة: التخطيط، الحالة، التخزين المحلي، والربط مع الـ API. بحب الشغل العربي RTL يتعمل من الأول، مش يتحوّل من إنجليزي في الآخر." data-en="I started React on my own in 2023 and work the whole interface: layout, state, local storage and API wiring. I like Arabic RTL built in from the start, not flipped from English at the end.">بدأت React بنفسي في 2023، وباشتغل على الواجهة كاملة: التخطيط، الحالة، التخزين المحلي، والربط مع الـ API. بحب الشغل العربي RTL يتعمل من الأول، مش يتحوّل من إنجليزي في الآخر.</p>
+          <p data-ar="وبجانب الفريلانس، بادير شركة تجارة قطع غيار، وده اللي خلاني أبني أدوات لمشاكل حقيقية بدل مشاريع تعليمية: كتالوج بدل الكتالوج الورقي، وبرنامج حسابات بدل الدفاتر." data-en="Alongside freelance work I run an auto-parts trading business, which is why my projects come from real problems instead of tutorials: a catalogue instead of a printed one, an accounting app instead of ledgers.">وبجانب الفريلانس، بادير شركة تجارة قطع غيار، وده اللي خلاني أبني أدوات لمشاكل حقيقية بدل مشاريع تعليمية: كتالوج بدل الكتالوج الورقي، وبرنامج حسابات بدل الدفاتر.</p>
+        </div>
+        <ul class="skills reveal">
+          <li><span class="s">React</span><span class="d">UI · STATE · HOOKS</span></li>
+          <li><span class="s">JavaScript</span><span class="d">ES6+</span></li>
+          <li><span class="s">Tailwind CSS</span><span class="d">RTL · RESPONSIVE</span></li>
+          <li><span class="s">HTML / CSS</span><span class="d">LAYOUT · A11Y</span></li>
+          <li><span class="s">Git</span><span class="d">GITHUB</span></li>
+          <li><span class="s">Capacitor / React Native</span><span class="d">ANDROID BUILDS</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec sec--dark contact" id="contact">
+    <div class="shell">
+      <div class="kicker reveal">
+        <span class="kicker__num">06</span>
+        <span class="kicker__label" data-ar="تواصل" data-en="Contact">تواصل</span>
+      </div>
+      <h2 class="reveal"><span data-ar="عندك شغل" data-en="Got a project">عندك شغل</span> <em data-ar="محتاج حد ينفذه؟" data-en="that needs building?">محتاج حد ينفذه؟</em></h2>
+      <p class="contact__body reveal" data-ar="ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة." data-en="Send me the project or the page you need, and I'll reply with a clear plan, timeline and price.">ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة.</p>
+
+      <div class="contact__links reveal">
+        <a class="clink" href="https://wa.me/201098665795" target="_blank" rel="noopener">
+          <span class="clink__k" data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+          <span class="clink__v" dir="ltr">+20 109 866 5795</span>
+        </a>
+        <a class="clink" href="mailto:scmohamed9@gmail.com">
+          <span class="clink__k" data-ar="إيميل" data-en="Email">إيميل</span>
+          <span class="clink__v" dir="ltr">scmohamed9@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot shell mono">
+  <span data-ar="محمد فرجاني — دمنهور، البحيرة، مصر" data-en="Mohamed Fergani — Damanhour, Beheira, Egypt">محمد فرجاني — دمنهور، البحيرة، مصر</span>
+  <span data-ar="٢٠٢٦" data-en="2026">٢٠٢٦</span>
+</footer>
+
+<script>
+(function(){
+  var html = document.documentElement;
+  html.classList.add('js');
+  var btn = document.getElementById('langBtn');
+  var label = document.getElementById('langLabel');
+  var nodes = document.querySelectorAll('[data-ar]');
+  var titleEl = document.querySelector('title');
+  var descEl = document.querySelector('meta[name="description"]');
+  var descs = {
+    ar: descEl.getAttribute('content'),
+    en: 'Mohamed Fergani, front-end developer in Damanhour, Beheira, Egypt. Arabic RTL interfaces and Android apps.'
+  };
+
+  function apply(lang){
+    var isAr = lang === 'ar';
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+    for (var i = 0; i < nodes.length; i++){
+      var v = nodes[i].getAttribute('data-' + lang);
+      if (v !== null) nodes[i].textContent = v;
+    }
+    titleEl.textContent = titleEl.getAttribute('data-' + lang);
+    descEl.setAttribute('content', descs[lang]);
+    label.textContent = isAr ? 'EN' : 'ع';
+    btn.setAttribute('aria-label', isAr ? 'Switch to English' : 'التبديل إلى العربية');
+    try { localStorage.setItem('pf-lang', lang); } catch(e){}
+  }
+
+  btn.addEventListener('click', function(){
+    apply(html.getAttribute('lang') === 'ar' ? 'en' : 'ar');
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem('pf-lang'); } catch(e){}
+  if (saved === 'en') apply('en');
+
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    for (var j = 0; j < items.length; j++) items[j].classList.add('in');
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+  for (var k = 0; k < items.length; k++) io.observe(items[k]);
+})();
+</script>
+</body>
+</html>
