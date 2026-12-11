@@ -5,212 +5,189 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-ar="محمد فرجاني — مطوّر واجهات أمامية" data-en="Mohamed Fergani — Front-end developer">محمد فرجاني — مطوّر واجهات أمامية</title>
 <meta name="description" content="محمد فرجاني، مطوّر واجهات أمامية من دمنهور، البحيرة. واجهات عربية RTL وتطبيقات أندرويد.">
-<meta name="theme-color" content="#F4EFE6">
+<meta name="theme-color" content="#0A0B0A">
 <meta property="og:title" content="محمد فرجاني — مطوّر واجهات أمامية">
 <meta property="og:description" content="واجهات عربية RTL وتطبيقات أندرويد: كتالوج جملة، برنامج حسابات، وتطبيق إدارة أموال.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130F'/%3E%3Cpath d='M20 50V14h6l6 22 6-22h6v36h-6V28l-6 18-6-18v22z' fill='%23D2451E'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0B0A'/%3E%3Cpath d='M20 50V14h6l6 22 6-22h6v36h-6V28l-6 18-6-18v22z' fill='%23FF5A2E'/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("pf-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   *,*::before,*::after{box-sizing:border-box}
   :root{
-    --paper:#F4EFE6;
-    --paper-2:#EAE2D3;
+    --bg:#F4EFE6;
+    --bg-2:#EAE2D3;
+    --card:#FBF8F2;
     --ink:#16130F;
     --ink-2:#4C453D;
     --ink-3:#857C70;
     --accent:#D2451E;
+    --accent-2:#E0902A;
     --line:rgba(22,19,15,.16);
     --line-2:rgba(22,19,15,.32);
+    --tint:rgba(22,19,15,.035);
+    --bar:rgba(244,239,230,.9);
+    --frame:rgba(22,19,15,.06);
+    --on-accent:#FFF7F2;
     --display:'Amiri',Georgia,serif;
     --body:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
     --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
-    --pad:clamp(20px,5vw,64px);
-    --max:1240px;
+    --pad:clamp(18px,4.4vw,56px);
+    --max:1180px;
+  }
+  html[data-theme="dark"]{
+    --bg:#0A0B0A;
+    --bg-2:#0F1211;
+    --card:#121615;
+    --ink:#F3EEE5;
+    --ink-2:rgba(243,238,229,.74);
+    --ink-3:rgba(243,238,229,.46);
+    --accent:#FF5A2E;
+    --accent-2:#FFAE3C;
+    --line:rgba(243,238,229,.13);
+    --line-2:rgba(243,238,229,.26);
+    --tint:rgba(243,238,229,.04);
+    --bar:rgba(10,11,10,.86);
+    --frame:rgba(243,238,229,.08);
+    --on-accent:#120A06;
   }
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{
-    margin:0;background:var(--paper);color:var(--ink);
-    font-family:var(--body);font-weight:400;font-size:17px;line-height:1.85;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden;
-  }
-  body::after{
-    content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.045;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
-    mix-blend-mode:multiply;
-  }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:400;font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit}
-  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;line-height:1.34}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;line-height:1.3}
   p{margin:0}
-  ::selection{background:var(--accent);color:var(--paper)}
+  ::selection{background:var(--accent);color:var(--on-accent)}
   :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-
   .shell{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad);position:relative}
   .mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;line-height:1.6}
-  .muted{color:var(--ink-3)}
+  .lede{color:var(--ink-2);font-size:clamp(15px,1.4vw,16.5px);line-height:1.95}
+  .accent{color:var(--accent)}
 
-  /* ---------- top bar ---------- */
-  .top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:40}
-  .top__in{display:flex;align-items:center;gap:14px;min-height:56px}
-  .top__name{font-family:var(--display);font-weight:700;font-size:17px;white-space:nowrap}
-  .top__sep{width:26px;height:1px;background:var(--line-2);flex:0 0 auto}
+  /* top */
+  .top{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .top__in{display:flex;align-items:center;gap:14px;min-height:60px}
+  .top__name{font-family:var(--display);font-weight:700;font-size:18px;white-space:nowrap}
   .top__loc{color:var(--ink-3)}
-  .top__right{margin-inline-start:auto;display:flex;align-items:center;gap:18px}
-  .top__link{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent;padding-block-end:2px;white-space:nowrap}
+  .top__right{margin-inline-start:auto;display:flex;align-items:center;gap:16px}
+  .top__link{text-decoration:none;color:var(--ink-2);white-space:nowrap;border-bottom:1px solid transparent;padding-block-end:2px}
   .top__link:hover{color:var(--accent);border-color:var(--accent)}
-  @media(max-width:620px){
-    .top__loc,.top__sep{display:none}
-    .top__right{gap:14px}
-  }
-  @media(max-width:420px){
-    .top__link[href="#about"]{display:none}
-  }
-  .lang{
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
-    background:none;border:1px solid var(--line-2);color:var(--ink);
-    padding:5px 10px;cursor:pointer;transition:background .15s,color .15s,border-color .15s;
-  }
-  .lang:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  @media(max-width:720px){.top__loc{display:none}.top__link[href="#about"],.top__link[href="#caps"]{display:none}}
+  .lang{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;background:none;border:1px solid var(--line-2);color:var(--ink);padding:5px 10px;cursor:pointer;border-radius:2px}
+  .lang:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--body);font-weight:600;font-size:14.5px;padding:11px 18px;border-radius:3px;border:1px solid var(--line-2);color:var(--ink);transition:transform .15s ease,background .15s ease,color .15s ease,border-color .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn--primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+  .btn--primary:hover{background:#FF6E45}
+  .btn--ghost:hover{border-color:var(--ink);background:var(--tint)}
 
-  /* ---------- hero ---------- */
-  .hero{padding-block:clamp(28px,4vw,44px) clamp(40px,6vw,72px);overflow:hidden}
-  .hero__meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;color:var(--ink-2);margin-block-end:clamp(22px,3.4vw,38px)}
-  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);padding:4px 9px;color:var(--ink)}
-  .tag i{width:6px;height:6px;background:var(--accent);display:inline-block}
-  .hero__grid{display:grid;gap:clamp(26px,3.5vw,44px)}
-  @media(min-width:900px){
-    .hero__grid{grid-template-columns:minmax(0,1fr) clamp(270px,29vw,400px);align-items:start}
-  }
-  .hero h1{
-    font-size:clamp(2.85rem,7.9vw,6.1rem);
-    line-height:1.2;
-    font-weight:700;
-  }
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero h1 .line{display:block}
-  .hero__bio{margin-block-start:clamp(20px,2.6vw,30px);max-width:42ch;color:var(--ink-2);font-size:clamp(15px,1.5vw,16.5px);line-height:2}
-  .hero__stack{display:flex;flex-wrap:wrap;gap:6px 18px;margin-block-start:26px;color:var(--ink-3)}
-  @media(max-width:520px){.hero__stack{gap:4px 12px;font-size:10.5px}}
-  .hero__stack span{white-space:nowrap}
+  /* hero */
+  .hero{position:relative;padding-block:clamp(36px,6vw,76px) clamp(34px,5vw,64px);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset-inline-end:-10%;top:-30%;width:70vw;height:70vw;max-width:900px;max-height:900px;pointer-events:none;
+    background:radial-gradient(circle at 50% 50%,rgba(255,90,46,.16),rgba(255,174,60,.06) 45%,transparent 70%)}
+  .hero__badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line-2);border-radius:100px;padding:5px 12px;color:var(--ink);background:var(--tint)}
+  .hero__badge i{width:7px;height:7px;border-radius:50%;background:#3ED598;box-shadow:0 0 0 3px rgba(62,213,152,.16);display:inline-block}
+  .hero__grid{display:grid;gap:clamp(24px,3.4vw,46px);margin-block-start:clamp(20px,3vw,32px)}
+  @media(min-width:900px){.hero__grid{grid-template-columns:minmax(0,1fr) clamp(260px,28vw,370px);align-items:center}}
+  .hero h1{font-size:clamp(2.5rem,6.4vw,4.9rem);line-height:1.18;letter-spacing:-.01em}
+  .hero h1 .sub{display:block;font-family:var(--body);font-weight:600;font-size:clamp(1rem,1.9vw,1.35rem);color:var(--ink-2);line-height:1.5;margin-block-start:14px;letter-spacing:0}
+  .hero__bio{margin-block-start:clamp(16px,2.4vw,24px);max-width:46ch}
+  .hero__cta{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:clamp(22px,3vw,30px)}
+  .portrait{position:relative;margin:0;border-radius:6px;padding:6px;background:linear-gradient(150deg,rgba(210,69,30,.8),rgba(224,144,42,.35) 45%,var(--frame))}
+  .portrait img{width:100%;height:auto;border-radius:3px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:saturate(.96) contrast(1.03)}
+  .portrait figcaption{position:absolute;inset-inline:12px;bottom:12px;display:flex;justify-content:space-between;gap:10px;color:#F3EEE5;background:rgba(10,11,10,.72);border:1px solid var(--line);border-radius:3px;padding:6px 9px;backdrop-filter:blur(6px)}
+  @media(max-width:899px){.portrait{max-width:340px;margin-inline:auto}}
 
-  .portrait{position:relative;margin:0}
-  .portrait img{width:100%;height:auto;filter:saturate(.95) contrast(1.02)}
-  .portrait figcaption{margin-block-start:9px;display:flex;justify-content:space-between;gap:12px;color:var(--ink-3)}
-  @media(max-width:899px){.portrait{max-width:420px}}
-  @media(min-width:900px){
-    .portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
-  }
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;margin-block-start:clamp(28px,4vw,44px);overflow:hidden}
+  .stat{background:var(--bg-2);padding:clamp(14px,2.4vw,22px)}
+  .stat b{display:block;font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.1}
+  .stat--text b{font-family:var(--body);font-weight:600;font-size:clamp(.95rem,1.6vw,1.15rem);line-height:1.35}
+  .stat span{display:block;margin-block-start:6px;color:var(--ink-3);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em}
+  @media(max-width:560px){.stats{grid-template-columns:1fr 1fr}}
 
-  /* ---------- section scaffolding ---------- */
-  .sec{padding-block:clamp(52px,7vw,96px);border-top:1px solid var(--line)}
-  .sec--dark{background:var(--ink);color:var(--paper);border-top:0}
-  .sec--sand{background:var(--paper-2)}
-  .sec--tight{padding-block:clamp(44px,5.5vw,74px)}
-  .kicker{
-    display:flex;align-items:center;gap:14px;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
-    color:#3B352D;padding-block-end:10px;border-bottom:1px solid var(--line);
-    margin-block-end:clamp(24px,3.4vw,40px);
-  }
-  .sec--dark .kicker{color:rgba(244,239,230,.6);border-color:rgba(244,239,230,.26)}
+  /* chips */
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-block-start:clamp(18px,2.4vw,26px);padding:0;list-style:none}
+  .chips li{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ink-2);border:1px solid var(--line);border-radius:100px;padding:4px 11px;background:var(--tint)}
+
+  /* sections */
+  .sec{padding-block:clamp(44px,6vw,84px);border-top:1px solid var(--line)}
+  .kicker{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--ink-3);padding-block-end:10px;border-bottom:1px solid var(--line);margin-block-end:clamp(20px,3vw,32px)}
   .kicker__num{color:var(--accent);font-weight:500}
-  .sec--dark .kicker__num{color:#E9714A}
   .kicker__label{flex:1}
-  .kicker__meta{color:var(--ink-3)}
-  .sec--dark .kicker__meta{color:rgba(244,239,230,.42)}
   @media(max-width:680px){.kicker__meta{display:none}}
+  h2.big{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.26}
+  .sec__intro{max-width:56ch;margin-block-start:12px}
 
-  h2.big{font-size:clamp(2.1rem,5.4vw,3.9rem);line-height:1.28}
-  h2.big em{font-style:normal;color:var(--accent)}
-  .lede{color:var(--ink-2);font-size:clamp(15px,1.45vw,16.5px);line-height:2}
-  .sec--dark .lede{color:rgba(244,239,230,.8)}
-
-  /* ---------- 01 catalogue ---------- */
-  .plate{position:relative;margin:0}
-  .plate img{width:100%;height:auto;border:1px solid var(--line)}
-  .plate figcaption{display:flex;justify-content:space-between;gap:6px 14px;margin-block-start:9px;color:var(--ink-3);flex-wrap:wrap}
-  @media(max-width:700px){.plate figcaption{flex-direction:column;gap:2px}}
-  .p1__head{display:grid;gap:clamp(18px,3vw,44px);margin-block-start:clamp(26px,3.4vw,42px)}
-  @media(min-width:880px){
-    .p1__head{grid-template-columns:minmax(0,1fr) minmax(0,.92fr)}
-    .p1__text{padding-block-start:8px}
-  }
-  .p1__title .idx{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--accent);display:block;margin-block-end:8px}
-  .p1__title .lede{margin-block-start:6px}
-  .facts{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
-  .facts li{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
-  .facts b{font-family:var(--mono);font-weight:400;font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);min-width:74px;flex:0 0 auto;padding-block-start:4px}
-  .cta-line{display:inline-flex;align-items:center;gap:10px;margin-block-start:24px;text-decoration:none;color:var(--ink);font-family:var(--display);font-size:19px;font-weight:700;border-bottom:1px solid var(--accent);padding-block-end:2px}
-  .cta-line:hover{color:var(--accent)}
-  .cta-line svg{flex:0 0 auto}
-
-  /* ---------- 02 accounts ---------- */
-  .app2{display:grid;gap:clamp(26px,4vw,64px)}
-  @media(min-width:880px){.app2{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}}
-  .specs{list-style:none;margin:0;padding:0;border-top:1px solid rgba(244,239,230,.22)}
-  .specs li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(244,239,230,.13);font-size:14px;color:rgba(244,239,230,.88)}
-  .specs span{font-family:var(--mono);font-size:10.5px;color:rgba(244,239,230,.52);letter-spacing:.08em;text-align:end;padding-block-start:4px}
-  .note{margin-block-start:22px;color:var(--ink-3)}
-  .sec--dark .note{color:rgba(244,239,230,.42)}
-
-  /* ---------- 03 flousy ---------- */
-  .app3{display:grid;gap:clamp(26px,4vw,64px)}
-  @media(min-width:880px){.app3{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}}
-  .wallets{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-  @media(min-width:560px){.wallets{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,44px)}}
-  .wallets li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
-  .wallets .w{font-family:var(--display);font-size:20px;font-weight:700}
-  .wallets .n{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);letter-spacing:.08em}
-
-  /* ---------- 04 graduation ---------- */
-  .grad{display:grid;gap:clamp(18px,2.6vw,32px)}
-  @media(min-width:780px){
-    .grad{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:start}
-    .grad figure:nth-child(2){margin-block-start:clamp(30px,7vw,110px)}
-  }
-  .grad figure{margin:0}
-  .grad img{width:100%;height:auto;border:1px solid var(--line)}
-  .grad figcaption{margin-block-start:8px;color:var(--ink-3)}
-
-  /* ---------- 05 about ---------- */
-  .about{display:grid;gap:clamp(26px,4vw,64px)}
-  @media(min-width:880px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-  .about p{color:var(--ink-2);font-size:clamp(15px,1.45vw,16.5px);line-height:2;margin-block-end:18px}
+  /* about + skills */
+  .about{display:grid;gap:clamp(24px,3.6vw,56px)}
+  @media(min-width:880px){.about{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+  .about p{color:var(--ink-2);font-size:clamp(15px,1.4vw,16.5px);line-height:1.95;margin-block-end:16px}
   .skills{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
   .skills li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
   .skills .s{font-family:var(--display);font-size:19px;font-weight:700}
   .skills .d{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);letter-spacing:.08em;text-align:end}
 
-  /* ---------- contact ---------- */
-  .contact{padding-block:clamp(60px,8vw,120px)}
-  .contact h2{font-size:clamp(2.4rem,6.6vw,4.6rem);line-height:1.24}
-  .contact h2 em{font-style:normal;color:#E9714A}
-  .contact__body{margin-block-start:clamp(22px,3vw,34px);max-width:44ch;color:rgba(244,239,230,.74);font-size:16px;line-height:1.95}
-  .contact__links{margin-block-start:clamp(30px,4.4vw,48px);border-top:1px solid rgba(244,239,230,.2)}
-  .clink{
-    display:flex;align-items:baseline;justify-content:space-between;gap:18px;
-    padding:20px 0;border-bottom:1px solid rgba(244,239,230,.2);
-    text-decoration:none;color:var(--paper);
-    transition:color .16s ease,padding-inline-start .16s ease;
-  }
-  .clink:hover{color:#E9714A;padding-inline-start:10px}
-  .clink__k{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:700}
-  .clink__v{font-family:var(--mono);font-size:12px;letter-spacing:.07em;color:rgba(244,239,230,.66);text-align:end}
-  .clink:hover .clink__v{color:#E9714A}
-  .contact__note{margin-block-start:24px;color:rgba(244,239,230,.4)}
+  /* filters */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:clamp(20px,3vw,30px)}
+  .filters button{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;background:transparent;color:var(--ink-2);border:1px solid var(--line-2);border-radius:100px;padding:6px 14px;cursor:pointer;transition:all .15s ease}
+  .filters button:hover{color:var(--ink);border-color:var(--ink)}
+  .filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 
-  /* ---------- footer ---------- */
+  /* project */
+  .proj{padding-block:clamp(30px,4.4vw,52px);border-top:1px solid var(--line);margin-block-start:clamp(24px,3.4vw,38px)}
+  .proj:first-of-type{border-top:0;margin-block-start:0;padding-block-start:clamp(20px,3vw,30px)}
+  .proj[hidden]{display:none}
+  .proj__top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;justify-content:space-between}
+  .proj__tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--accent)}
+  .proj h3{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+  .proj__sub{color:var(--ink-2);font-size:clamp(14.5px,1.35vw,16px);margin-block-start:6px}
+  .proj__body{margin-block-start:clamp(16px,2.4vw,24px)}
+  .shots{display:flex;gap:clamp(10px,1.6vw,18px);overflow-x:auto;padding-block-end:8px;scroll-snap-type:x mandatory;margin-block-start:clamp(16px,2.4vw,24px)}
+  .shots figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
+  .shots img{border:1px solid var(--line);border-radius:3px;background:var(--bg-2)}
+  .shots figcaption{font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:var(--ink-3);margin-block-start:7px}
+  .shots--web{display:grid;grid-template-columns:1fr;gap:clamp(12px,2vw,20px);overflow:visible}
+  @media(min-width:820px){.shots--web{grid-template-columns:1.12fr .88fr;align-items:start}}
+  .shots--web img{width:100%;height:auto}
+  .shots--app img{height:clamp(320px,42vw,470px);width:auto}
+  .story{display:grid;gap:clamp(14px,2.2vw,26px);margin-block-start:clamp(18px,2.6vw,28px)}
+  @media(min-width:780px){.story{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .story div>span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--accent);margin-block-end:6px}
+  .story p{color:var(--ink-2);font-size:14.5px;line-height:1.85;max-width:36ch}
+  .proj__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block-start:clamp(16px,2.4vw,24px)}
+  .link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--accent);border-bottom:1px solid rgba(255,90,46,.4);padding-block-end:2px}
+  .link:hover{border-color:var(--accent)}
+  .note{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--ink-3)}
+
+  /* capabilities */
+  .caps{list-style:none;margin:clamp(18px,2.6vw,28px) 0 0;padding:0;border-top:1px solid var(--line)}
+  .caps li{display:grid;gap:6px;padding:clamp(14px,2vw,20px) 0;border-bottom:1px solid var(--line)}
+  @media(min-width:820px){.caps li{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(14px,3vw,40px);align-items:baseline}}
+  .caps b{font-family:var(--display);font-size:clamp(1.1rem,2vw,1.45rem);font-weight:700}
+  .caps span{color:var(--ink-2);font-size:14.5px;line-height:1.8}
+
+  /* contact */
+  .contact{padding-block:clamp(52px,7vw,96px);border-top:1px solid var(--line);position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;inset-inline-start:-10%;bottom:-40%;width:60vw;height:60vw;max-width:760px;max-height:760px;pointer-events:none;background:radial-gradient(circle,rgba(255,90,46,.14),transparent 68%)}
+  .contact h2{font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.24}
+  .contact__body{margin-block-start:clamp(16px,2.4vw,26px);max-width:46ch;color:var(--ink-2)}
+  .contact__links{margin-block-start:clamp(24px,3.4vw,38px);border-top:1px solid var(--line)}
+  .clink{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:color .16s ease,padding-inline-start .16s ease}
+  .clink:hover{color:var(--accent);padding-inline-start:10px}
+  .clink__k{font-family:var(--display);font-size:clamp(1.3rem,3vw,1.9rem);font-weight:700}
+  .clink__v{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-3);text-align:end}
+  .clink:hover .clink__v{color:var(--accent)}
+  .contact__note{margin-block-start:20px;color:var(--ink-3)}
+
+  /* footer */
   .foot{border-top:1px solid var(--line);padding-block:20px 32px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--ink-3)}
 
-  html.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .65s cubic-bezier(.2,.7,.3,1),transform .65s cubic-bezier(.2,.7,.3,1)}
   html.js .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    html.js .reveal{opacity:1;transform:none;transition:none}
-  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -218,180 +195,58 @@
 <header class="top">
   <div class="shell top__in">
     <span class="top__name" data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span>
-    <span class="top__sep" aria-hidden="true"></span>
     <span class="mono top__loc" data-ar="دمنهور · البحيرة" data-en="Damanhour · Beheira">دمنهور · البحيرة</span>
     <div class="top__right">
       <a class="mono top__link" href="#work" data-ar="المشاريع" data-en="Work">المشاريع</a>
       <a class="mono top__link" href="#about" data-ar="عني" data-en="About">عني</a>
+      <a class="mono top__link" href="#caps" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a class="mono top__link" href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      <button class="lang" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي"><span id="themeLabel">دارك</span></button>
       <button class="lang" id="langBtn" type="button" aria-label="Switch language / تغيير اللغة"><span id="langLabel">EN</span></button>
     </div>
   </div>
 </header>
 
 <main>
-
-  <!-- HERO -->
   <section class="hero">
     <div class="shell">
-      <div class="hero__meta mono">
-        <span class="tag"><i aria-hidden="true"></i><span data-ar="متاح لمشاريع فريلانس" data-en="Open to freelance work">متاح لمشاريع فريلانس</span></span>
-        <span data-ar="واجهات أمامية · React" data-en="Front-end · React">واجهات أمامية · React</span>
-      </div>
-
+      <span class="hero__badge mono"><i aria-hidden="true"></i><span data-ar="متاح لمشاريع فريلانس" data-en="Open to freelance work">متاح لمشاريع فريلانس</span></span>
       <div class="hero__grid">
         <div>
           <h1>
-            <span class="line" data-ar="بابني واجهات" data-en="I build Arabic">بابني واجهات</span>
-            <span class="line" data-ar="عربية" data-en="interfaces">عربية</span>
-            <span class="line"><em data-ar="بتشتغل صح." data-en="that work.">بتشتغل صح.</em></span>
+            <span data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span>
+            <span class="sub" data-ar="مطوّر واجهات أمامية · دمنهور، البحيرة" data-en="Front-end developer · Damanhour, Beheira">مطوّر واجهات أمامية · دمنهور، البحيرة</span>
           </h1>
-          <p class="hero__bio" data-ar="مطوّر واجهات أمامية من دمنهور، البحيرة. اتعلّمت React بنفسي من 2023، وبابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ." data-en="Front-end developer from Damanhour, Beheira. Self-taught in React since 2023, I build Arabic RTL interfaces and Android apps that are used in real work: a B2B wholesale catalogue for auto-parts traders, an accounting and inventory app, and a money-and-wallets manager.">مطوّر واجهات أمامية من دمنهور، البحيرة. اتعلّمت React بنفسي من 2023، وبابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ.</p>
-          <div class="hero__stack mono">
-            <span>React</span><span>JavaScript</span><span>Tailwind CSS</span><span>Capacitor</span><span>Git</span>
+          <p class="hero__bio lede" data-ar="بابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ. اتعلّمت React بنفسي من 2023." data-en="I build Arabic RTL interfaces and Android apps that are used in real work: a B2B wholesale catalogue for auto-parts traders, an accounting and inventory app, and a money-and-wallets manager. Self-taught in React since 2023.">بابني واجهات عربية RTL وتطبيقات أندرويد بتستخدم فعلاً في شغل حقيقي: كتالوج جملة لتجار قطع غيار السيارات، وبرنامج حسابات ومخزون، وتطبيق لإدارة الأموال والمحافظ. اتعلّمت React بنفسي من 2023.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="https://wa.me/201098665795" target="_blank" rel="noopener">
+              <span data-ar="كلّمني واتساب" data-en="WhatsApp me">كلّمني واتساب</span>
+            </a>
+            <a class="btn btn--ghost" href="#work" data-ar="شوف المشاريع" data-en="See the work">شوف المشاريع</a>
+            <a class="btn btn--ghost" href="mailto:scmohamed9@gmail.com" data-ar="إيميل" data-en="Email">إيميل</a>
           </div>
         </div>
-
         <figure class="portrait">
           <img src="assets/portrait.jpg" width="800" height="1000" alt="محمد فرجاني">
-          <figcaption class="mono">
-            <span data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span>
-            <span data-ar="٢٠٢٦" data-en="2026">٢٠٢٦</span>
-          </figcaption>
+          <figcaption class="mono"><span data-ar="محمد فرجاني" data-en="Mohamed Fergani">محمد فرجاني</span><span dir="ltr">Front-end</span></figcaption>
         </figure>
       </div>
+
+      <div class="stats">
+        <div class="stat"><b><span data-count="3">٣</span></b><span data-ar="مشاريع حقيقية" data-en="REAL PROJECTS">مشاريع حقيقية</span></div>
+        <div class="stat"><b><span data-count="2025">٢٠٢٥</span></b><span data-ar="مشروع التخرج" data-en="GRADUATION">مشروع التخرج</span></div>
+        <div class="stat stat--text"><b><span data-ar="ويب + أندرويد" data-en="Web + Android">ويب + أندرويد</span></b><span data-ar="المنصّات" data-en="PLATFORMS">المنصّات</span></div>
+      </div>
+
+      <ul class="chips">
+        <li>React</li><li>JavaScript</li><li>Tailwind CSS</li><li>HTML / CSS</li><li>Git</li><li>Capacitor</li>
+      </ul>
     </div>
   </section>
 
-  <!-- 01 CATALOGUE -->
-  <section class="sec" id="work">
-    <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">01</span>
-        <span class="kicker__label" data-ar="مشروع ويب — كتالوج جملة" data-en="Web project — B2B catalogue">مشروع ويب — كتالوج جملة</span>
-        <span class="kicker__meta" data-ar="عربي RTL" data-en="Arabic RTL">عربي RTL</span>
-      </div>
-
-      <figure class="plate reveal">
-        <picture>
-          
-          <img src="assets/almadina-products.jpg" width="1280" height="990" alt="صفحة المنتجات في كتالوج المدينة المنورة: كروت أصناف بأرقام وأسعار بالجنيه">
-        </picture>
-        <figcaption class="mono">
-          <span data-ar="صفحة المنتجات — من الكتالوج الحقيقي" data-en="Products page — from the real catalogue">صفحة المنتجات — من الكتالوج الحقيقي</span>
-          <span data-ar="نموذج تجريبي ببيانات وهمية" data-en="demo build, sample data">نموذج تجريبي ببيانات وهمية</span>
-        </figcaption>
-      </figure>
-
-      <div class="p1__head">
-        <div class="p1__title reveal">
-          <span class="idx">01 / 04</span>
-          <h2 class="big" data-ar="المدينة المنورة" data-en="Al Madina">المدينة المنورة</h2>
-          <p class="lede" data-ar="كتالوج قطع غيار سيارات للتجار بالجملة" data-en="Wholesale auto-parts catalogue for traders">كتالوج قطع غيار سيارات للتجار بالجملة</p>
-        </div>
-        <div class="p1__text reveal">
-          <p class="lede" data-ar="الكتالوج بيستبدل الكتالوج الورقي اللي كان بيتبعت للعملاء: أصناف مقسّمة على أقسام، بحث وفلترة، قائمة استفسار بتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار. الواجهة عربية من الأول ومتجاوبة، وبتفتح من الموبايل زي الديسكتوب." data-en="The catalogue replaces the printed one that used to go to customers: items split by category, search and filters, an inquiry list sent to the trader on WhatsApp, and an admin panel for items, prices and visitor accounts. Arabic-first and fully responsive, it works the same on a phone as on a desktop.">الكتالوج بيستبدل الكتالوج الورقي اللي كان بيتبعت للعملاء: أصناف مقسّمة على أقسام، بحث وفلترة، قائمة استفسار بتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار. الواجهة عربية من الأول ومتجاوبة، وبتفتح من الموبايل زي الديسكتوب.</p>
-          <ul class="facts">
-            <li><b data-ar="الواجهة" data-en="FRONT">الواجهة</b><span data-ar="عربي RTL · متجاوبة · بحث وفلترة" data-en="Arabic RTL · responsive · search and filters">عربي RTL · متجاوبة · بحث وفلترة</span></li>
-            <li><b data-ar="الإدارة" data-en="ADMIN">الإدارة</b><span data-ar="لوحة تحكم للأصناف والأسعار والزوار" data-en="panel for items, prices and visitors">لوحة تحكم للأصناف والأسعار والزوار</span></li>
-            <li><b data-ar="الطلب" data-en="ORDERS">الطلب</b><span data-ar="قائمة استفسار تُرسل على واتساب" data-en="inquiry list sent to WhatsApp">قائمة استفسار تُرسل على واتساب</span></li>
-          </ul>
-          <a class="cta-line" href="https://ferganiii.github.io/almadina-demo/" target="_blank" rel="noopener noreferrer">
-            <span data-ar="افتح النموذج التجريبي" data-en="Open the live demo">افتح النموذج التجريبي</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 ACCOUNTS APP -->
-  <section class="sec sec--dark">
-    <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">02</span>
-        <span class="kicker__label" data-ar="تطبيق أندرويد — محاسبة ومخزون" data-en="Android app — accounting and inventory">تطبيق أندرويد — محاسبة ومخزون</span>
-        <span class="kicker__meta">ANDROID</span>
-      </div>
-
-      <div class="app2">
-        <div class="reveal">
-          <h2 class="big" data-ar="حسابات" data-en="Hesabat">حسابات</h2>
-          <p class="lede" style="margin-block-start:14px;max-width:38ch" data-ar="برنامج محاسبة ومخزون لمحلات وتجار: فواتير، أرصدة، مخزون، وتقارير، كله على الموبايل ومن غير إنترنت." data-en="Accounting and inventory for shops and traders: invoices, balances, stock and reports, all on the phone and without internet.">برنامج محاسبة ومخزون لمحلات وتجار: فواتير، أرصدة، مخزون، وتقارير، كله على الموبايل ومن غير إنترنت.</p>
-          <p class="lede" style="margin-block-start:16px;max-width:42ch" data-ar="التطبيق مبني بـ React و Capacitor، وبياناته كلها على الجهاز في قاعدة بيانات محلية مشفّرة بـ SQLCipher، ومفتاحها محفوظ في Android Keystore، وبيطبع الإيصالات على طابعة بلوتوث حرارية." data-en="Built with React and Capacitor. All data stays on the device in a local database encrypted with SQLCipher, with the key held in Android Keystore. Receipts print on a Bluetooth thermal printer.">التطبيق مبني بـ React و Capacitor، وبياناته كلها على الجهاز في قاعدة بيانات محلية مشفّرة بـ SQLCipher، ومفتاحها محفوظ في Android Keystore، وبيطبع الإيصالات على طابعة بلوتوث حرارية.</p>
-          <p class="mono note" data-ar="شاشات التطبيق متاحة عند الطلب" data-en="App screens available on request">شاشات التطبيق متاحة عند الطلب</p>
-        </div>
-        <ul class="specs reveal">
-          <li><span data-ar="فواتير بيع وشراء وسداد" data-en="Sales, purchase and payment invoices">فواتير بيع وشراء وسداد</span><span>INVOICES</span></li>
-          <li><span data-ar="أرصدة العملاء والموردين" data-en="Customer and supplier balances">أرصدة العملاء والموردين</span><span>BALANCES</span></li>
-          <li><span data-ar="مخزون بتكلفة المتوسط المرجّح" data-en="Inventory at weighted-average cost">مخزون بتكلفة المتوسط المرجّح</span><span>STOCK</span></li>
-          <li><span data-ar="تقارير أرباح" data-en="Profit reports">تقارير أرباح</span><span>REPORTS</span></li>
-          <li><span data-ar="طباعة على طابعة حرارية" data-en="Thermal receipt printing">طباعة على طابعة حرارية</span><span>ESC/POS</span></li>
-          <li><span data-ar="قاعدة بيانات مشفّرة" data-en="Encrypted local database">قاعدة بيانات مشفّرة</span><span>SQLCIPHER</span></li>
-          <li><span data-ar="مفتاح التشفير في Keystore" data-en="Encryption key in Keystore">مفتاح التشفير في Keystore</span><span>KEYSTORE</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 FLOUSY -->
-  <section class="sec sec--tight">
-    <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">03</span>
-        <span class="kicker__label" data-ar="تطبيق أندرويد — إدارة أموال" data-en="Android app — money manager">تطبيق أندرويد — إدارة أموال</span>
-        <span class="kicker__meta">ANDROID</span>
-      </div>
-
-      <div class="app3">
-        <div class="reveal">
-          <h2 class="big" data-ar="فلوسي" data-en="Flousy">فلوسي</h2>
-          <p class="lede" style="margin-block-start:14px;max-width:40ch" data-ar="كل فلوسك في مكان واحد: رصيد كل محفظة، وكل حركة بتسجيلها — دخل، مصروف، تحويل، وتسوية رصيد." data-en="All your money in one place: each wallet's balance, and every movement logged — income, expense, transfer and balance reconciliation.">كل فلوسك في مكان واحد: رصيد كل محفظة، وكل حركة بتسجيلها — دخل، مصروف، تحويل، وتسوية رصيد.</p>
-          <p class="lede" style="margin-block-start:16px;max-width:40ch" data-ar="فيه تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة. مبني بـ React Native و Expo، وبيشتغل أوفلاين بالكامل." data-en="Reports and PDF/Excel export, plus a PIN or fingerprint lock. Built with React Native and Expo, and fully offline.">فيه تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة. مبني بـ React Native و Expo، وبيشتغل أوفلاين بالكامل.</p>
-          <p class="mono muted" style="margin-block-start:20px" data-ar="شاشات التطبيق متاحة عند الطلب" data-en="App screens available on request">شاشات التطبيق متاحة عند الطلب</p>
-        </div>
-        <ul class="wallets reveal">
-          <li><span class="w">WE Pay</span><span class="n">WALLET</span></li>
-          <li><span class="w" data-ar="فودافون كاش" data-en="Vodafone Cash">فودافون كاش</span><span class="n">WALLET</span></li>
-          <li><span class="w">InstaPay</span><span class="n">WALLET</span></li>
-          <li><span class="w">myFawry</span><span class="n">WALLET</span></li>
-          <li><span class="w" data-ar="كاش" data-en="Cash">كاش</span><span class="n">WALLET</span></li>
-          <li><span class="w" data-ar="حركات وتحويلات" data-en="Transactions and transfers">حركات وتحويلات</span><span class="n">LEDGER</span></li>
-          <li><span class="w" data-ar="تقارير وتصدير" data-en="Reports and export">تقارير وتصدير</span><span class="n">PDF · XLSX</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 04 GRADUATION -->
-  <section class="sec sec--sand">
-    <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">04</span>
-        <span class="kicker__label" data-ar="مشروع التخرج ٢٠٢٥" data-en="Graduation project, 2025">مشروع التخرج ٢٠٢٥</span>
-        <span class="kicker__meta">IRON GYM</span>
-      </div>
-      <div class="grad">
-        <figure class="reveal">
-          <img src="assets/grad-1.jpg" width="760" height="1013" alt="محمد ماسك كتيّب مشروع التخرج Iron Gym">
-          <figcaption class="mono" data-ar="كتيّب المشروع — يوم المناقشة" data-en="Project booklet — defence day">كتيّب المشروع — يوم المناقشة</figcaption>
-        </figure>
-        <figure class="reveal">
-          <img src="assets/grad-2.jpg" width="760" height="950" alt="صورة كاملة لمحمد مع كتيّب مشروع التخرج">
-          <figcaption class="mono" data-ar="Iron Gym" data-en="Iron Gym">Iron Gym</figcaption>
-        </figure>
-      </div>
-      <p class="lede reveal" style="margin-block-start:clamp(24px,3.4vw,38px);max-width:50ch" data-ar="مشروع تخرجي كان Iron Gym: ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها." data-en="My graduation project was Iron Gym, a web app for a gym, from the first screen to the last detail.">مشروع تخرجي كان Iron Gym: ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها.</p>
-    </div>
-  </section>
-
-  <!-- 05 ABOUT -->
   <section class="sec" id="about">
     <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">05</span>
-        <span class="kicker__label" data-ar="عني" data-en="About">عني</span>
-        <span class="kicker__meta" data-ar="دمنهور، البحيرة، مصر" data-en="Damanhour, Beheira, Egypt">دمنهور، البحيرة، مصر</span>
-      </div>
+      <div class="kicker reveal"><span class="kicker__num">01</span><span class="kicker__label" data-ar="نبذة عني" data-en="About">نبذة عني</span><span class="kicker__meta" data-ar="دمنهور، البحيرة، مصر" data-en="Damanhour, Beheira, Egypt">دمنهور، البحيرة، مصر</span></div>
       <div class="about">
         <div class="reveal">
           <p data-ar="بدأت React بنفسي في 2023، وباشتغل على الواجهة كاملة: التخطيط، الحالة، التخزين المحلي، والربط مع الـ API. بحب الشغل العربي RTL يتعمل من الأول، مش يتحوّل من إنجليزي في الآخر." data-en="I started React on my own in 2023 and work the whole interface: layout, state, local storage and API wiring. I like Arabic RTL built in from the start, not flipped from English at the end.">بدأت React بنفسي في 2023، وباشتغل على الواجهة كاملة: التخطيط، الحالة، التخزين المحلي، والربط مع الـ API. بحب الشغل العربي RTL يتعمل من الأول، مش يتحوّل من إنجليزي في الآخر.</p>
@@ -409,16 +264,148 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="sec sec--dark contact" id="contact">
+  <section class="sec" id="work">
     <div class="shell">
-      <div class="kicker reveal">
-        <span class="kicker__num">06</span>
-        <span class="kicker__label" data-ar="تواصل" data-en="Contact">تواصل</span>
+      <div class="kicker reveal"><span class="kicker__num">02</span><span class="kicker__label" data-ar="المشاريع" data-en="Work">المشاريع</span><span class="kicker__meta" data-ar="شغل حقيقي" data-en="Real work">شغل حقيقي</span></div>
+      <h2 class="big reveal" data-ar="مشاريع اتبنت لمشاكل حقيقية" data-en="Projects built for real problems">مشاريع اتبنت لمشاكل حقيقية</h2>
+      <p class="sec__intro lede reveal" data-ar="كل مشروع هنا شغّال ومستخدم، مش تمرين. الصور من التطبيقات نفسها." data-en="Every project here is running and used, not an exercise. The images are from the apps themselves.">كل مشروع هنا شغّال ومستخدم، مش تمرين. الصور من التطبيقات نفسها.</p>
+      <div class="filters reveal" role="group" aria-label="تصفية المشاريع">
+        <button type="button" data-filter="all" aria-pressed="true" data-ar="الكل" data-en="All">الكل</button>
+        <button type="button" data-filter="web" aria-pressed="false" data-ar="ويب" data-en="Web">ويب</button>
+        <button type="button" data-filter="app" aria-pressed="false" data-ar="أندرويد" data-en="Android">أندرويد</button>
+        <button type="button" data-filter="grad" aria-pressed="false" data-ar="التخرج" data-en="Graduation">التخرج</button>
       </div>
-      <h2 class="reveal"><span data-ar="عندك شغل" data-en="Got a project">عندك شغل</span> <em data-ar="محتاج حد ينفذه؟" data-en="that needs building?">محتاج حد ينفذه؟</em></h2>
-      <p class="contact__body reveal" data-ar="ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة." data-en="Send me the project or the page you need, and I'll reply with a clear plan, timeline and price.">ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة.</p>
+    </div>
+  </section>
 
+  <section class="sec" id="projects" style="border-top:0;padding-block-start:0">
+    <div class="shell">
+
+      <article class="proj reveal" data-cat="web">
+        <div class="proj__top">
+          <div>
+            <span class="proj__tag" data-ar="مشروع ويب · كتالوج جملة" data-en="WEB · B2B CATALOGUE">مشروع ويب · كتالوج جملة</span>
+            <h3 data-ar="المدينة المنورة" data-en="Al Madina">المدينة المنورة</h3>
+            <p class="proj__sub" data-ar="كتالوج قطع غيار سيارات للتجار بالجملة" data-en="Wholesale auto-parts catalogue for traders">كتالوج قطع غيار سيارات للتجار بالجملة</p>
+          </div>
+        </div>
+        <div class="shots shots--web">
+          <figure>
+            <img src="assets/almadina-hero.jpg" width="1600" height="797" loading="lazy" alt="الصفحة الرئيسية لكتالوج المدينة المنورة: عنوان المتجر وأزرار التصفح">
+            <figcaption data-ar="الصفحة الرئيسية" data-en="HOME PAGE">الصفحة الرئيسية</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/almadina-products.jpg" width="1600" height="1325" loading="lazy" alt="صفحة المنتجات: كروت أصناف بأرقام وأسعار بالجنيه">
+            <figcaption data-ar="صفحة المنتجات — من الكتالوج الحقيقي" data-en="PRODUCTS PAGE">صفحة المنتجات — من الكتالوج الحقيقي</figcaption>
+          </figure>
+        </div>
+        <div class="story">
+          <div><span data-ar="المشكلة" data-en="PROBLEM">المشكلة</span><p data-ar="الكتالوج كان ورقي، بيتحدّث بالأسعار الجديدة ويتبعت للتجار صورة على واتساب، والتاجر ما يقدرش يدوّر على صنف ولا يتأكد من السعر الحالي." data-en="The catalogue was printed, updated by hand and sent to traders as a photo on WhatsApp. A trader could not search for an item or check the current price.">الكتالوج كان ورقي، بيتحدّث بالأسعار الجديدة ويتبعت للتجار صورة على واتساب، والتاجر ما يقدرش يدوّر على صنف ولا يتأكد من السعر الحالي.</p></div>
+          <div><span data-ar="اللي اتعمل" data-en="WHAT I BUILT">اللي اتعمل</span><p data-ar="موقع بديل: أصناف على أقسام، بحث وفلترة، قائمة استفسار بتتجمّع وتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار." data-en="A site that replaces it: items by category, search and filters, an inquiry list that collects and goes to the trader on WhatsApp, and an admin panel for items, prices and visitor accounts.">موقع بديل: أصناف على أقسام، بحث وفلترة، قائمة استفسار بتتجمّع وتتبعت للتاجر على واتساب، ولوحة تحكم لإدارة الأصناف والأسعار وحسابات الزوار.</p></div>
+          <div><span data-ar="التقنيات" data-en="STACK">التقنيات</span><p data-ar="HTML و CSS و JavaScript، صفحة واحدة من غير فريمورك، عربي RTL من الأول ومتجاوب مع الموبايل." data-en="HTML, CSS and JavaScript. One page, no framework, Arabic RTL from the start and responsive on mobile.">HTML و CSS و JavaScript، صفحة واحدة من غير فريمورك، عربي RTL من الأول ومتجاوب مع الموبايل.</p></div>
+        </div>
+        <div class="proj__foot">
+          <a class="link" href="https://ferganiii.github.io/almadina-demo/" target="_blank" rel="noopener noreferrer">
+            <span data-ar="افتح النموذج التجريبي" data-en="Open the live demo">افتح النموذج التجريبي</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <span class="note" data-ar="نموذج تجريبي ببيانات وهمية" data-en="demo build, sample data">نموذج تجريبي ببيانات وهمية</span>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-cat="app">
+        <div class="proj__top">
+          <div>
+            <span class="proj__tag" data-ar="تطبيق أندرويد · محاسبة ومخزون" data-en="ANDROID · ACCOUNTING">تطبيق أندرويد · محاسبة ومخزون</span>
+            <h3 data-ar="حسابات" data-en="Hesabat">حسابات</h3>
+            <p class="proj__sub" data-ar="فواتير وأرصدة ومخزون وتقارير، على الموبايل ومن غير إنترنت" data-en="Invoices, balances, stock and reports, on the phone and offline">فواتير وأرصدة ومخزون وتقارير، على الموبايل ومن غير إنترنت</p>
+          </div>
+        </div>
+        <div class="shots shots--app">
+          <figure>
+            <img src="assets/acc-sales.jpg" width="700" height="1514" loading="lazy" alt="شاشة المبيعات في تطبيق حسابات: إجمالي المبيعات وعدد الفواتير">
+            <figcaption data-ar="المبيعات" data-en="SALES">المبيعات</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/acc-invoice.jpg" width="700" height="2275" loading="lazy" alt="شاشة فاتورة بيع: أصناف وكميات وأسعار وإجمالي">
+            <figcaption data-ar="فاتورة بيع" data-en="SALE INVOICE">فاتورة بيع</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/acc-items.jpg" width="700" height="1514" loading="lazy" alt="شاشة الأصناف في تطبيق حسابات: المخزون والتكلفة">
+            <figcaption data-ar="الأصناف والمخزون" data-en="ITEMS">الأصناف والمخزون</figcaption>
+          </figure>
+        </div>
+        <div class="story">
+          <div><span data-ar="المشكلة" data-en="PROBLEM">المشكلة</span><p data-ar="الفواتير والأرصدة كانت في دفاتر، فالحساب بيتوه، ومخزون الأصناف مش معروف بدقة، والتقارير بتتعمل بالورقة والقلم." data-en="Invoices and balances lived in ledgers, so the numbers drifted, stock was never accurate, and reports were done by hand.">الفواتير والأرصدة كانت في دفاتر، فالحساب بيتوه، ومخزون الأصناف مش معروف بدقة، والتقارير بتتعمل بالورقة والقلم.</p></div>
+          <div><span data-ar="اللي اتعمل" data-en="WHAT I BUILT">اللي اتعمل</span><p data-ar="تطبيق على الموبايل: فواتير بيع وشراء وسداد، أرصدة العملاء والموردين، مخزون بتكلفة المتوسط المرجّح، تقارير أرباح، وطباعة إيصال على طابعة بلوتوث حرارية." data-en="A phone app: sales, purchase and payment invoices, customer and supplier balances, inventory at weighted-average cost, profit reports, and receipts on a Bluetooth thermal printer.">تطبيق على الموبايل: فواتير بيع وشراء وسداد، أرصدة العملاء والموردين، مخزون بتكلفة المتوسط المرجّح، تقارير أرباح، وطباعة إيصال على طابعة بلوتوث حرارية.</p></div>
+          <div><span data-ar="التقنيات" data-en="STACK">التقنيات</span><p data-ar="React و Capacitor، وقاعدة بيانات محلية مشفّرة بـ SQLCipher ومفتاحها في Android Keystore، والطباعة ESC/POS، وكله بيشتغل أوفلاين." data-en="React and Capacitor, a local database encrypted with SQLCipher with its key in Android Keystore, ESC/POS printing, and everything runs offline.">React و Capacitor، وقاعدة بيانات محلية مشفّرة بـ SQLCipher ومفتاحها في Android Keystore، والطباعة ESC/POS، وكله بيشتغل أوفلاين.</p></div>
+        </div>
+        <div class="proj__foot">
+          <span class="note" data-ar="شاشات من التطبيق — ببيانات تجريبية" data-en="Screens from the app, sample data">شاشات من التطبيق — ببيانات تجريبية</span>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-cat="app">
+        <div class="proj__top">
+          <div>
+            <span class="proj__tag" data-ar="تطبيق أندرويد · إدارة أموال" data-en="ANDROID · MONEY MANAGER">تطبيق أندرويد · إدارة أموال</span>
+            <h3 data-ar="فلوسي" data-en="Flousy">فلوسي</h3>
+            <p class="proj__sub" data-ar="كل فلوسك في مكان واحد: أرصدة المحافظ وكل حركة" data-en="All your money in one place: wallet balances and every movement">كل فلوسك في مكان واحد: أرصدة المحافظ وكل حركة</p>
+          </div>
+        </div>
+        <div class="story">
+          <div><span data-ar="المشكلة" data-en="PROBLEM">المشكلة</span><p data-ar="الفلوس متفرّقة على محافظ كتير، وكل واحدة ليها رصيد وحركات، فمتابعة الفلوس كانت بتروح في النص." data-en="Money sits across several wallets, each with its own balance and movements, so tracking it got lost in the middle.">الفلوس متفرّقة على محافظ كتير، وكل واحدة ليها رصيد وحركات، فمتابعة الفلوس كانت بتروح في النص.</p></div>
+          <div><span data-ar="اللي اتعمل" data-en="WHAT I BUILT">اللي اتعمل</span><p data-ar="تطبيق بيسجّل كل حركة — دخل، مصروف، تحويل، وتسوية رصيد — على كل محفظة، مع تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة." data-en="An app that logs every movement — income, expense, transfer and balance reconciliation — per wallet, with reports, PDF and Excel export, and a PIN or fingerprint lock.">تطبيق بيسجّل كل حركة — دخل، مصروف، تحويل، وتسوية رصيد — على كل محفظة، مع تقارير وتصدير PDF و Excel، وقفل بـ PIN أو بصمة.</p></div>
+          <div><span data-ar="التقنيات" data-en="STACK">التقنيات</span><p data-ar="React Native و Expo، وبيشتغل أوفلاين بالكامل، والبيانات على الجهاز." data-en="React Native and Expo, fully offline, with the data kept on the device.">React Native و Expo، وبيشتغل أوفلاين بالكامل، والبيانات على الجهاز.</p></div>
+        </div>
+        <ul class="chips"><li>React Native</li><li>Expo</li><li>OFFLINE</li><li>PDF · XLSX</li><li>PIN · BIOMETRIC</li></ul>
+        <div class="proj__foot"><span class="note" data-ar="شاشات التطبيق متاحة عند الطلب" data-en="App screens available on request">شاشات التطبيق متاحة عند الطلب</span></div>
+      </article>
+
+      <article class="proj reveal" data-cat="grad">
+        <div class="proj__top">
+          <div>
+            <span class="proj__tag" data-ar="مشروع التخرج · ٢٠٢٥" data-en="GRADUATION · 2025">مشروع التخرج · ٢٠٢٥</span>
+            <h3>Iron Gym</h3>
+            <p class="proj__sub" data-ar="ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها" data-en="A web app for a gym, from the first screen to the last detail">ويب أب لصالة جيم، من أول الواجهة لحد آخر تفصيلة فيها</p>
+          </div>
+        </div>
+        <div class="shots shots--web">
+          <figure>
+            <img src="assets/grad-1.jpg" width="760" height="1013" loading="lazy" alt="محمد ماسك كتيّب مشروع التخرج Iron Gym">
+            <figcaption data-ar="كتيّب المشروع — يوم المناقشة" data-en="PROJECT BOOKLET">كتيّب المشروع — يوم المناقشة</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/grad-2.jpg" width="760" height="950" loading="lazy" alt="صورة كاملة لمحمد مع كتيّب مشروع التخرج">
+            <figcaption data-ar="Iron Gym — ٢٠٢٥" data-en="Iron Gym — 2025">Iron Gym — ٢٠٢٥</figcaption>
+          </figure>
+        </div>
+        <div class="proj__foot"><span class="note" data-ar="مشروع تخرجي ٢٠٢٥" data-en="My 2025 graduation project">مشروع تخرجي ٢٠٢٥</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="sec" id="caps">
+    <div class="shell">
+      <div class="kicker reveal"><span class="kicker__num">03</span><span class="kicker__label" data-ar="الخدمات" data-en="Services">الخدمات</span><span class="kicker__meta" data-ar="شغل عن بُعد" data-en="Remote work">شغل عن بُعد</span></div>
+      <h2 class="big reveal" data-ar="إيه اللي أقدر أعمله لك" data-en="What I can build for you">إيه اللي أقدر أعمله لك</h2>
+      <p class="sec__intro lede reveal" data-ar="خدمات مبنية على شغل عملته فعلاً، مش قائمة من بروشور." data-en="Services grounded in work I have actually done, not a brochure list.">خدمات مبنية على شغل عملته فعلاً، مش قائمة من بروشور.</p>
+      <ul class="caps reveal">
+        <li><b data-ar="واجهات عربية RTL" data-en="Arabic RTL interfaces">واجهات عربية RTL</b><span data-ar="تخطيط واتجاه وخطوط من الأول، مش تحويل من إنجليزي في الآخر." data-en="Layout, direction and type set from the start, not flipped from English at the end.">تخطيط واتجاه وخطوط من الأول، مش تحويل من إنجليزي في الآخر.</span></li>
+        <li><b data-ar="من تصميم لفكرة شغالة" data-en="From a design to a working page">من تصميم لفكرة شغالة</b><span data-ar="أحوّل التصميم لصفحة متجاوبة بنفس التفاصيل، وتشتغل على الموبايل زي الديسكتوب." data-en="I turn the design into a responsive page with the same detail, working the same on a phone as on a desktop.">أحوّل التصميم لصفحة متجاوبة بنفس التفاصيل، وتشتغل على الموبايل زي الديسكتوب.</span></li>
+        <li><b data-ar="إصلاح مشروع React قائم" data-en="Fixing an existing React project">إصلاح مشروع React قائم</b><span data-ar="مشاكل الحالة والأداء والتصميم على الموبايل، وتنظيم الكود اللي كبر زيادة عن اللزوم." data-en="State, performance and mobile layout problems, plus tidying code that has grown past its size.">مشاكل الحالة والأداء والتصميم على الموبايل، وتنظيم الكود اللي كبر زيادة عن اللزوم.</span></li>
+        <li><b data-ar="لوحة تحكم للمحتوى" data-en="An admin panel">لوحة تحكم للمحتوى</b><span data-ar="إضافة وتعديل الأصناف والأسعار والمحتوى من غير ما حد يلمس الكود." data-en="Add and edit items, prices and content without anyone touching the code.">إضافة وتعديل الأصناف والأسعار والمحتوى من غير ما حد يلمس الكود.</span></li>
+        <li><b data-ar="تطبيق أندرويد بواجهة ويب" data-en="An Android app from a web UI">تطبيق أندرويد بواجهة ويب</b><span data-ar="نفس الواجهة تتحوّل تطبيق أندرويد بـ Capacitor، بيشتغل أوفلاين وبقاعدة بيانات محلية." data-en="The same interface becomes an Android app with Capacitor, running offline with a local database.">نفس الواجهة تتحوّل تطبيق أندرويد بـ Capacitor، بيشتغل أوفلاين وبقاعدة بيانات محلية.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="shell">
+      <div class="kicker reveal"><span class="kicker__num">04</span><span class="kicker__label" data-ar="تواصل" data-en="Contact">تواصل</span></div>
+      <h2 class="reveal"><span data-ar="عندك شغل" data-en="Got a project">عندك شغل</span> <span class="accent" data-ar="محتاج حد ينفذه؟" data-en="that needs building?">محتاج حد ينفذه؟</span></h2>
+      <p class="contact__body reveal" data-ar="ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة." data-en="Send me the project or the page you need, and I'll reply with a clear plan, timeline and price.">ابعتلي فكرة المشروع أو الصفحة اللي محتاجها، وهرد عليك بخطة ووقت ومصاريف واضحة.</p>
       <div class="contact__links reveal">
         <a class="clink" href="https://wa.me/201098665795" target="_blank" rel="noopener">
           <span class="clink__k" data-ar="واتساب" data-en="WhatsApp">واتساب</span>
@@ -429,9 +416,9 @@
           <span class="clink__v" dir="ltr">scmohamed9@gmail.com</span>
         </a>
       </div>
+      <p class="contact__note mono" data-ar="أسرع طريقة للوصول: واتساب." data-en="Fastest way to reach me: WhatsApp.">أسرع طريقة للوصول: واتساب.</p>
     </div>
   </section>
-
 </main>
 
 <footer class="foot shell mono">
@@ -443,6 +430,23 @@
 (function(){
   var html = document.documentElement;
   html.classList.add('js');
+
+  /* theme */
+  var tBtn = document.getElementById('themeBtn');
+  var tLabel = document.getElementById('themeLabel');
+  function setTheme(t){
+    if (t === 'dark') html.setAttribute('data-theme','dark'); else html.removeAttribute('data-theme');
+    tLabel.textContent = (t === 'dark') ? 'فاتح' : 'دارك';
+    var mt = document.querySelector('meta[name="theme-color"]');
+    if (mt) mt.setAttribute('content', t === 'dark' ? '#0A0B0A' : '#F4EFE6');
+    try { localStorage.setItem('pf-theme', t); } catch(e){}
+  }
+  setTheme(html.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  tBtn.addEventListener('click', function(){
+    setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  /* language */
   var btn = document.getElementById('langBtn');
   var label = document.getElementById('langLabel');
   var nodes = document.querySelectorAll('[data-ar]');
@@ -452,42 +456,94 @@
     ar: descEl.getAttribute('content'),
     en: 'Mohamed Fergani, front-end developer in Damanhour, Beheira, Egypt. Arabic RTL interfaces and Android apps.'
   };
-
-  function apply(lang){
-    var isAr = lang === 'ar';
-    html.setAttribute('lang', lang);
+  var lang = 'ar';
+  function fmtNum(n){
+    var s = String(n);
+    if (lang !== 'ar') return s;
+    return s.replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+  }
+  function renderStats(){
+    var els = document.querySelectorAll('[data-count]');
+    for (var i = 0; i < els.length; i++) els[i].textContent = fmtNum(els[i].getAttribute('data-count'));
+  }
+  function apply(l){
+    lang = l;
+    var isAr = l === 'ar';
+    html.setAttribute('lang', l);
     html.setAttribute('dir', isAr ? 'rtl' : 'ltr');
     for (var i = 0; i < nodes.length; i++){
-      var v = nodes[i].getAttribute('data-' + lang);
+      var v = nodes[i].getAttribute('data-' + l);
       if (v !== null) nodes[i].textContent = v;
     }
-    titleEl.textContent = titleEl.getAttribute('data-' + lang);
-    descEl.setAttribute('content', descs[lang]);
+    titleEl.textContent = titleEl.getAttribute('data-' + l);
+    descEl.setAttribute('content', descs[l]);
     label.textContent = isAr ? 'EN' : 'ع';
     btn.setAttribute('aria-label', isAr ? 'Switch to English' : 'التبديل إلى العربية');
-    try { localStorage.setItem('pf-lang', lang); } catch(e){}
+    tLabel.textContent = (html.getAttribute('data-theme') === 'dark') ? (isAr ? 'فاتح' : 'Light') : (isAr ? 'دارك' : 'Dark');
+    if (counted) renderStats();
+    try { localStorage.setItem('pf-lang', l); } catch(e){}
+  }
+  btn.addEventListener('click', function(){ apply(lang === 'ar' ? 'en' : 'ar'); });
+
+  /* counters */
+  var counted = false;
+  function runCounters(){
+    if (counted) return;
+    counted = true;
+    var els = document.querySelectorAll('[data-count]');
+    for (var i = 0; i < els.length; i++){
+      (function(el){
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        if (!target || target < 12){ el.textContent = fmtNum(target); return; }
+        var start = Date.now();
+        function step(){
+          var p = Math.min(1, (Date.now() - start) / 900);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmtNum(Math.round(target * eased));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      })(els[i]);
+    }
   }
 
-  btn.addEventListener('click', function(){
-    apply(html.getAttribute('lang') === 'ar' ? 'en' : 'ar');
-  });
-
-  var saved = null;
-  try { saved = localStorage.getItem('pf-lang'); } catch(e){}
-  if (saved === 'en') apply('en');
-
-  var items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    for (var j = 0; j < items.length; j++) items[j].classList.add('in');
-    return;
+  /* reveal + counters trigger */
+  var targets = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      for (var i = 0; i < entries.length; i++){
+        if (entries[i].isIntersecting){ entries[i].target.classList.add('in'); io.unobserve(entries[i].target); }
+      }
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    for (var j = 0; j < targets.length; j++) io.observe(targets[j]);
+    var statsEl = document.querySelector('.stats');
+    if (statsEl){
+      var io2 = new IntersectionObserver(function(e){
+        if (e[0].isIntersecting){ runCounters(); io2.disconnect(); }
+      }, { threshold: 0.3 });
+      io2.observe(statsEl);
+    }
+  } else {
+    for (var k = 0; k < targets.length; k++) targets[k].classList.add('in');
+    runCounters();
   }
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+
+  /* project filters */
+  var fbtns = document.querySelectorAll('.filters button');
+  var projs = document.querySelectorAll('.proj');
+  for (var f = 0; f < fbtns.length; f++){
+    fbtns[f].addEventListener('click', function(){
+      var cat = this.getAttribute('data-filter');
+      for (var b = 0; b < fbtns.length; b++) fbtns[b].setAttribute('aria-pressed', fbtns[b] === this ? 'true' : 'false');
+      for (var p = 0; p < projs.length; p++){
+        var show = (cat === 'all') || (projs[p].getAttribute('data-cat') === cat);
+        if (show) projs[p].removeAttribute('hidden'); else projs[p].setAttribute('hidden','');
+      }
     });
-  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
-  for (var k = 0; k < items.length; k++) io.observe(items[k]);
+  }
+
+  try { var saved = localStorage.getItem('pf-lang'); if (saved === 'en') apply('en'); } catch(e){}
 })();
 </script>
 </body>
-           </html>
+</html>
