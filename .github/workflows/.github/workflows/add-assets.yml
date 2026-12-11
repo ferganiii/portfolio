@@ -1,0 +1,30 @@
+name: add-assets
+on:
+  push:
+    paths:
+      - '.github/workflows/add-assets.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode images
+        run: |
+          mkdir -p assets
+          base64 -d portrait.b64 > assets/portrait.jpg
+          base64 -d almadina-products.b64 > assets/almadina-products.jpg
+          base64 -d grad-1.b64 > assets/grad-1.jpg
+          cat grad-2.a.b64 grad-2.b.b64 | base64 -d > assets/grad-2.jpg
+          ls -l assets
+          sha256sum assets/*.jpg
+      - name: Commit and clean up
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git rm --quiet portrait.b64 almadina-products.b64 grad-1.b64 grad-2.a.b64 grad-2.b.b64
+          git rm --quiet .github/workflows/add-assets.yml
+          git commit -m "Add original-quality images to assets/"
+          git push
